@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="logo-title logo-desc">
-  <title id="logo-title">AI 出题精灵 · 题印</title>
+  <title id="logo-title">Dawson 题印 · AI 出题精灵</title>
   <desc id="logo-desc">把「题」字继续留在朱印里，延续现存标识，但收进更端正的方印。</desc>
   <style>
     .ink { fill: var(--logo-ink, #1B1711); }

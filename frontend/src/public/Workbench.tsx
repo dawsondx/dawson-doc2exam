@@ -191,7 +191,13 @@ export function Workbench() {
   const links = ["prepare", "review/" + id, "export/" + id];
   return <div className="atelier">
     <header className="desk-header">
-      <div className="brand"><img src={seal} alt="" width="36" height="36" />题印</div>
+      <div className="brand">
+        <img src={seal} alt="" width="36" height="36" />
+        <span className="brand-text">
+          <span className="brand-name">Dawson 题印</span>
+          <span className="brand-sub">dawson-doc2exam</span>
+        </span>
+      </div>
       <button className="mobile-tools" onClick={() => setLibrary(!library)} aria-expanded={library}>文档与历史</button>
       <nav aria-label="出卷流程">{["准备出卷","审校","导出"].map((title,i) =>
         <button key={title} aria-current={i === current ? "step" : undefined} disabled={i > 0 && !paper}
@@ -234,8 +240,12 @@ export function Workbench() {
             q.status === "exported" ? "已导出" : q.status === "ready" ? "可导出" : "草稿"}</small>
         </button>
       </li>)}</ul>
-      <a className="author" href="https://view.dawsondx.top/" target="_blank" rel="noopener noreferrer">
-        Dawson 聊 AI 提效 <Icon name="external" size={13} /></a>
+      <div className="shelf-foot">
+        <a className="author" href="https://view.dawsondx.top/" target="_blank" rel="noopener noreferrer">
+          Dawson 聊 AI 提效 <Icon name="external" size={13} /></a>
+        <a className="author" href="https://github.com/dawsondx/dawson-doc2exam" target="_blank" rel="noopener noreferrer">
+          dawson-doc2exam <Icon name="external" size={13} /></a>
+      </div>
     </aside>
     <main className={"desk-main " + page}>
       {persistError && <div className="warning draft-warning persist-warning">

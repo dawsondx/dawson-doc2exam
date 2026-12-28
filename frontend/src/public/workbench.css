@@ -29,7 +29,10 @@
   grid-column:1/-1; position:sticky; top:0; z-index:40; background:#fbf8f1; border-bottom:var(--rule);
   padding-right:3vw; gap:24px;
 }
-.brand { width:var(--rail); font:600 26px var(--font-display); padding-left:26px; letter-spacing:.12em }
+.brand { width:var(--rail); padding-left:22px; flex-shrink:0 }
+.brand-text { display:flex; flex-direction:column; gap:2px; min-width:0; line-height:1.1 }
+.brand-name { font:600 19px/1.15 var(--font-display); letter-spacing:.04em; white-space:nowrap }
+.brand-sub { font:500 10px/1 var(--font-outlier); letter-spacing:.1em; color:#675f51; white-space:nowrap }
 .desk-header nav { height:100%; margin-right:auto; gap:clamp(8px,2vw,32px) }
 .desk-header nav button { height:100%; border-radius:0; padding:0 6px; color:#655f52; border-bottom:3px solid transparent }
 .desk-header nav span { font:500 12px var(--font-outlier) }
@@ -67,7 +70,9 @@
 .shelf-item { width:100%; text-align:left; padding:10px 8px; margin-top:4px }
 .shelf-item svg { flex-shrink:0 }
 .shelf-item small { display:block; margin-top:4px; font-size:12px }
-.author { margin-top:auto; padding:32px 8px 0; font-size:13px; color:#675f51 }
+.shelf-foot { margin-top:auto; padding:24px 8px 0; display:flex; flex-direction:column; gap:6px }
+.author { font-size:13px; color:#675f51 }
+.author:hover { color:var(--pine) }
 .desk-main { width:100%; max-width:1300px; padding:32px clamp(22px,3vw,52px) 80px; margin-inline:auto; min-width:0 }
 .prepare-body, .desk-main.export { max-width:850px; margin:auto; margin-top:0 }
 .atelier h1 { margin:0 0 22px }
@@ -182,8 +187,10 @@ body:has(.ai-sheet[open]) { overflow:hidden }
 @media(max-width:800px) {
   .atelier { --bar:148px }
   .desk-header { display:grid; grid-template-columns:auto 1fr auto; grid-template-rows:56px 46px 44px; gap:0 10px; padding:0 12px }
-  .brand { padding:0; font-size:20px; gap:5px }
-  .brand img { width:30px }
+  .brand { padding:0; gap:6px }
+  .brand img { width:30px; height:30px }
+  .brand-name { font-size:15px; letter-spacing:.02em }
+  .brand-sub { font-size:9px; letter-spacing:.06em }
   .ai-link { grid-column:3; grid-row:1; padding:0 8px; gap:4px; font-size:13px; min-height:40px }
   .mode-actions { grid-column:1/-1; grid-row:3; justify-content:space-between; gap:8px; border-top:1px dotted #d9d0c0; padding:4px 0 }
   .mode-badge { font-size:11px; padding:3px 8px }

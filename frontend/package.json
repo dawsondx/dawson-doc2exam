@@ -1,7 +1,12 @@
 {
   "name": "frontend",
+  "description": "dawson-doc2exam · Dawson 题印（AI 出题精灵）前端工作台",
   "private": true,
   "version": "0.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dawsondx/dawson-doc2exam.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

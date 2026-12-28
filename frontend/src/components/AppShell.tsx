@@ -195,15 +195,26 @@ function AuthorNote() {
           </p>
         </div>
       </div>
-      <a
-        href="https://view.dawsondx.top/"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 self-start rounded-[var(--radius-sm)] border border-[var(--color-rule-strong)] bg-[var(--color-paper-hi)] px-4 text-[13px] text-[var(--color-ink)] transition-[border-color,color] duration-[var(--dur-short)] ease-[var(--ease-paper)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] sm:self-auto"
-      >
-        我的个人网站
-        <Icon name="external" size={13} className="text-[var(--color-muted)]" />
-      </a>
+      <div className="flex shrink-0 flex-wrap items-center gap-2 self-start sm:self-auto">
+        <a
+          href="https://github.com/dawsondx/dawson-doc2exam"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-[var(--radius-sm)] border border-[var(--color-rule-strong)] bg-[var(--color-paper-hi)] px-4 text-[13px] text-[var(--color-ink)] transition-[border-color,color] duration-[var(--dur-short)] ease-[var(--ease-paper)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        >
+          GitHub 仓库
+          <Icon name="external" size={13} className="text-[var(--color-muted)]" />
+        </a>
+        <a
+          href="https://view.dawsondx.top/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-[var(--radius-sm)] border border-[var(--color-rule-strong)] bg-[var(--color-paper-hi)] px-4 text-[13px] text-[var(--color-ink)] transition-[border-color,color] duration-[var(--dur-short)] ease-[var(--ease-paper)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        >
+          我的个人网站
+          <Icon name="external" size={13} className="text-[var(--color-muted)]" />
+        </a>
+      </div>
     </section>
   );
 }
@@ -232,10 +243,10 @@ export function AppShell({
             <BrandMark />
             <span className="min-w-0">
               <span className="block truncate font-[family-name:var(--font-display)] text-[18px] font-semibold leading-none tracking-[-0.01em] text-[var(--color-ink)] group-hover:text-[var(--color-accent)]">
-                AI 出题精灵
+                Dawson 题印 · AI 出题精灵
               </span>
               <span className="mt-1.5 hidden font-[family-name:var(--font-outlier)] text-[8px] uppercase leading-none tracking-[0.22em] text-[var(--color-muted)] sm:block">
-                Document · Intelligence · Paper
+                DAWSON-DOC2EXAM · PAPER ATELIER
               </span>
             </span>
           </button>
@@ -276,7 +287,7 @@ export function AppShell({
               纸上学问，题上有据。
             </p>
             <p className="font-[family-name:var(--font-outlier)] text-[8px] tracking-[0.18em] text-[var(--color-muted)]">
-              AI QUIZ ATELIER · VOL. 01 · LOCAL
+              DAWSON-DOC2EXAM · AI QUIZ ATELIER · LOCAL
             </p>
           </div>
         </div>

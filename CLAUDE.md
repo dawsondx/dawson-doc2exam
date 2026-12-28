@@ -1,4 +1,4 @@
-# AI出题精灵 - 项目规则
+# dawson-doc2exam · Dawson 题印（AI 出题精灵） - 项目规则
 
 ## 权威文件
 

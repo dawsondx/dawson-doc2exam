@@ -1,8 +1,9 @@
-# AI出题精灵（题印） - 产品与研发规格书 v2.0（保留 v1.1 基线）
+# dawson-doc2exam · Dawson 题印（AI 出题精灵） - 产品与研发规格书 v2.0（保留 v1.1 基线）
 
 **当前版本**：2.0（阶段 A、B 修订；下文第 0–24 章完整保留 v1.1 历史契约作为基线）<br>
 **v1.1 基线日期**：2026-08-23<br>
-**v2.0 修订日期**：2026-12-20<br>
+**v2.0 修订日期**：2026-12-28<br>
+**GitHub 仓库**：`dawsondx/dawson-doc2exam`（线上域名保持 `https://doc2exam.dawsondx.top/` 与 `/demo/` 不变）<br>
 **适用形态**：公开 BYOK 网页版（主推进，`doc2exam.dawsondx.top`，纯浏览器解析与直连）与 Windows 11 本地部署版（保留兼容）<br>
 **主要读者**：负责研发与验收的 AI 及产品负责人<br>
 **产品目标**：把文字版 PDF/DOCX 批量转换为可追溯、可复核的单选题、判断题和填空题，并同时导出题目版与答案版 Word。
@@ -63,6 +64,16 @@
    - **内置示例文档（仅 `publicmock` 模式）**：准备页提供「载入内置示例文档」按钮，在浏览器本地实时生成结构完整的虚构中文制度 `.docx`（含章节标题、正文段落与表格行）并走真实 `uploadDocuments` + Mammoth 解析链路，支持用户一键走通出题 → 审校 → 导出双 Word 全流程；已存在同名就绪文档时直接勾选复用而不重复新增。用户仍可随时上传自己的 PDF/DOCX 体验。
    - **桌面端隔离**：无 `VITE_PUBLIC_MODE` 的桌面端构建与旧版八步演示模式不渲染上述公开站双模式跳转入口或内置示例按钮。
 4. **CI 与验证契约**：`deploy-pages.yml` 构建后校验 `site-dist/index.html`、`site-dist/CNAME`、`site-dist/demo/index.html` 均存在且 `site-dist/demo/CNAME` 不存在。单元测试须覆盖存储键隔离、示例文档生成与解析出题校验、桌面端不渲染跳转入口；Playwright 公开版 E2E 须针对 `site-dist/` 联合静态服务实测 `/` ↔ `/demo/` 双向跳转、完整模拟流程与正式版存储零污染。
+
+### 阶段 B 补充 · 品牌命名对齐（`dawson-doc2exam`）
+
+1. **仓库与对外展示命名**：
+   - GitHub 仓库统一为 `dawsondx/dawson-doc2exam`，对齐 `dawsondx/dawson-skills-radar` 的 `dawson-` 前缀命名体系。
+   - README 主标题采用 `dawson-doc2exam · 题印（AI 出题精灵）`，对外展示名称对齐 `dawson-doc2exam · AI 出题精灵`。
+   - 浏览器 `<title>` 更新为 `Dawson 题印 · AI 出题精灵 · dawson-doc2exam`；公开版工作台顶栏展示 `Dawson 题印`（副标 `dawson-doc2exam`）并在侧栏底部提供个人主页与仓库链接；桌面端顶栏展示 `Dawson 题印 · AI 出题精灵`（副标 `DAWSON-DOC2EXAM · PAPER ATELIER`）并在页脚附带仓库入口。三档宽度（1440 / 768 / 390 px）保持 Paper Atelier 克制风格且零横向溢出。
+2. **线上域名与既有技术契约兼容**：
+   - 线上部署域名 `https://doc2exam.dawsondx.top/`（含 `/demo/`）与 `frontend/public/CNAME`（`doc2exam.dawsondx.top`）保持不变；`vite.config.ts` 保持相对路径 `base: "./"`，`.github/workflows/deploy-pages.yml` 使用 `${GITHUB_REPOSITORY}` 动态推送 `gh-pages`，仓库改名后无缝兼容。
+   - 为避免破坏存量用户的本地凭据、浏览器历史数据与 v1.1 自动化契约，IndexedDB/Web Storage 键名、本地版 `/api/health` 的 `app: "AI出题精灵"`、Windows 凭据服务名 `AI出题精灵`、连接测试固定字符串 `AI出题精灵连接测试` 及默认 Word 导出标题/文件名（「AI出题精灵 · 试题」/`AI出题精灵_YYYYMMDD_题目版.docx`）均保持向后兼容不变。
 
 ### A. 产品形态与主流程方向
 

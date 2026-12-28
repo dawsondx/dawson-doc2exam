@@ -1,8 +1,8 @@
-# <img src="./docs/logo/svg/07-ti-seal.svg" width="36" alt="题字朱印"> 题印 · Doc2Exam
+# <img src="./docs/logo/svg/07-ti-seal.svg" width="36" alt="Dawson 题印朱印"> dawson-doc2exam · 题印（AI 出题精灵）
 
 上传 PDF 或 DOCX 制度文档，让 AI 起草单选题、判断题和填空题。讲师逐题对照原文，改好后导出两份 Word，**题目版发给学员，答案版留作讲评**。
 
-[在线体验](https://doc2exam.dawsondx.top/) · [免 Key 模拟版](https://doc2exam.dawsondx.top/demo/) · [下载题目版](./docs/readme/题目版.docx?raw=true) · [下载答案版](./docs/readme/答案版.docx?raw=true)
+**[在线体验](https://doc2exam.dawsondx.top/)** · **[免 Key 模拟版](https://doc2exam.dawsondx.top/demo/)** · **[GitHub 仓库](https://github.com/dawsondx/dawson-doc2exam)** · [下载题目版](./docs/readme/题目版.docx?raw=true) · [下载答案版](./docs/readme/答案版.docx?raw=true)
 
 **借用展具，至少要提前多久提交申请？** 切到这道题，就能看到《展具借用办法》第 1 段。答案是“两个工作日”，少了“工作”两字就可能算错日期。
 
@@ -28,10 +28,11 @@
 
 ### 本地预览双入口站点（可选，基于 `main` 分支）
 
-准备好 Git 和 Node.js 24（含 npm），在仓库根目录的 `frontend` 目录下执行：
+准备好 Git 和 Node.js 24（含 npm），克隆仓库后在 `frontend` 目录下执行：
 
 ```powershell
-cd frontend
+git clone https://github.com/dawsondx/dawson-doc2exam.git
+cd dawson-doc2exam\frontend
 npm.cmd ci
 npm.cmd run build:site
 $env:PORT = "42739"; node scripts/serve-site.mjs
@@ -103,6 +104,8 @@ $env:PORT = "42739"; node scripts/serve-site.mjs
 **Windows 11 本地版**保留八步流程，适合需要本机文件和历史记录的场景。安装 [uv](https://docs.astral.sh/uv/getting-started/installation/) 和 [Node.js 24](https://nodejs.org/)，在仓库根目录用 PowerShell 安装并启动。
 
 ```powershell
+git clone https://github.com/dawsondx/dawson-doc2exam.git
+cd dawson-doc2exam
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 .\start.bat
 ```
@@ -111,4 +114,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 
 [产品与接口规格](./quiz-generator-spec.md) · [工作台验证](./docs/stage-b-verification.md) · [选材验证](./docs/public-material-scope-verification.md) · [任务恢复验证](./docs/public-recovery-verification.md) · [本地版验证](./VERIFICATION.md)
 
-由 [Dawson](https://view.dawsondx.top/) 维护 · 公众号「Dawson聊AI提效」
+由 [Dawson](https://view.dawsondx.top/) 维护 · 公众号「Dawson聊AI提效」 · [GitHub · dawson-doc2exam](https://github.com/dawsondx/dawson-doc2exam)

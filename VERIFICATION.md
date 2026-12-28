@@ -1,4 +1,4 @@
-# AI 出题精灵 · 验证报告
+# dawson-doc2exam（AI 出题精灵）· 验证报告
 
 - 日期:2026-11-07(本轮 Bug 修复后重跑;上一轮 2026-08-24)
 - 版本:1.1.0(对应 `backend/app/config.py` 的 `__version__`)
